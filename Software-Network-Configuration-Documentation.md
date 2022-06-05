@@ -1,14 +1,8 @@
-# OHSNAP Software/Network Configuration Documentation
-
-Internal documentation for the OHSNAP project.
-
-https://www.noisebridge.net/wiki/OHSNAP
-
-## General research
+# General research
 
 https://paulgorman.org/technical/dnsmasq-dnscrypt-proxy-privacy.txt.html
 
-### PF reading
+## PF reading
 
 - https://www.openbsd.org/faq/pf/
 - https://home.nuug.no/~peter/pftutorial/#1
@@ -17,7 +11,7 @@ https://paulgorman.org/technical/dnsmasq-dnscrypt-proxy-privacy.txt.html
 - https://nostarch.com/pf3
   - https://nostarch.com/download/pf3_ch3.pdf
 
-### VPN
+## VPN
 
 - Wireguard
   - https://www.tumfatig.net/2020/a-mesh-vpn-using-openbsd-and-wireguard/
@@ -25,7 +19,7 @@ https://paulgorman.org/technical/dnsmasq-dnscrypt-proxy-privacy.txt.html
 - [tinc](https://www.tinc-vpn.org/)
 - Use built-in IKEv2 ?
 
-### Observability
+## Observability
 
 - Need a security scanner for package vulnerabilities?
 - [ntopng](https://www.ntop.org/products/traffic-analysis/ntop/)
@@ -72,7 +66,7 @@ https://paulgorman.org/technical/dnsmasq-dnscrypt-proxy-privacy.txt.html
   - lightweight, can restart processes
   - https://mmonit.com/monit/
 
-### Messaging/communication
+## Messaging/communication
 
 - https://github.com/victronenergy/dbus-mqtt
 - Other MQTT
@@ -100,7 +94,7 @@ https://paulgorman.org/technical/dnsmasq-dnscrypt-proxy-privacy.txt.html
   - https://stackoverflow.com/questions/38838199/how-to-implement-end-to-end-encryption-using-xmpp-configured-to-archive-the-mess
 - https://stackoverflow.com/questions/62394557/python-lan-messenger-notification
 
-### Services
+## Services
 
 - DNSSec using unbound with SSL or dnscrypt
 - Also look at uBlock Origin lists
@@ -115,14 +109,14 @@ https://paulgorman.org/technical/dnsmasq-dnscrypt-proxy-privacy.txt.html
   - https://www.tumfatig.net/2020/from-1password-on-icloud-to-bitwarden-on-openbsd/
 - Support Tor and I2P?
 
-### Content filtering
+## Content filtering
 
 - https://www.ntop.org/products/traffic-analysis/ntopng-edge/
 - https://www.sunnyvalley.io/sensei
 - https://www.tumfatig.net/2019/blocking-ads-using-unbound8-on-openbsd/
   - https://www.tumfatig.net/2019/storing-unbound8-logs-into-influxdb/
 
-### Existing solutions
+## Existing solutions
 
 - https://calomel.org/pfstat.html
   - https://calomel.org/rrdtool.html
@@ -152,7 +146,7 @@ https://paulgorman.org/technical/dnsmasq-dnscrypt-proxy-privacy.txt.html
   - https://www.securepoint.de/produkte/utm-firewalls/black-dwarf-firewall/
   - https://duckduckgo.com/?sites=distrowatch.com&k7=%23fdffe3&k1=-1&q=firewall&sa=Go
 
-### Misc reading
+## Misc reading
 
 - http://roscidus.com/blog/blog/2016/01/01/a-unikernel-firewall-for-qubesos/
 - https://www.freebsd.org/cgi/man.cgi?apropos=0&manpath=NetBSD%206.0&query=rump&sektion=3
